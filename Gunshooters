@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Battle Guardians: Arena Heroes</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Roboto', sans-serif;
+            background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+            color: #fff;
+        }
+
+        header {
+            padding: 20px;
+            text-align: center;
+            background: rgba(0,0,0,0.5);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            color: #ffd700;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 10px 0;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffd700;
+        }
+
+        .hero-section {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 80vh;
+            text-align: center;
+            background: url('https://images.unsplash.com/photo-1618475467602-63f6b47ff2bc?auto=format&fit=crop&w=1470&q=80') no-repeat center center/cover;
+            position: relative;
+        }
+
+        .hero-section::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: rgba(0,0,0,0.5);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-content h2 {
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+
+        .hero-content p {
+            font-size: 1.2em;
+            margin-bottom: 30px;
+        }
+
+        .hero-content a {
+            padding: 15px 30px;
+            background: #ffd700;
+            color: #000;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .hero-content a:hover {
+            background: #e6c200;
+        }
+
+        .features {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .features h2 {
+            font-size: 2em;
+            margin-bottom: 40px;
+            color: #ffd700;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .feature {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 15px;
+            transition: 0.3s;
+        }
+
+        .feature:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .feature h3 {
+            margin-bottom: 15px;
+            color: #ffd700;
+        }
+
+        .feature p {
+            font-size: 1em;
+        }
+
+        footer {
+            padding: 20px;
+            text-align: center;
+            background: rgba(0,0,0,0.7);
+        }
+
+        footer p {
+            margin: 0;
+            font-size: 0.9em;
+        }
+
+        /* Responsive */
+        @media(max-width: 768px){
+            .hero-content h2 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Battle Guardians: Arena Heroes</h1>
+        <nav>
+            <a href="#features">Features</a>
+            <a href="#download">Download</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-content">
+            <h2>Join the Arena, Become a Guardian!</h2>
+            <p>Fast-paced, tactical battles with unique heroes and epic arenas. Team up, compete, and rise to the top!</p>
+            <a href="#download">Pre-register Now</a>
+        </div>
+    </section>
+
+    <section class="features" id="features">
+        <h2>Game Features</h2>
+        <div class="feature-grid">
+            <div class="feature">
+                <h3>Unique Heroes</h3>
+                <p>Play as heroes with unique abilities and ultimate skills. Each hero offers a different playstyle.</p>
+            </div>
+            <div class="feature">
+                <h3>Dynamic Arenas</h3>
+                <p>Battle across stunning arenas with interactive environments. Every match feels fresh and exciting.</p>
+            </div>
+            <div class="feature">
+                <h3>Team Play</h3>
+                <p>Join friends, create teams, and climb the rankings in competitive modes or co-op challenges.</p>
+            </div>
+            <div class="feature">
+                <h3>Cosmetic Rewards</h3>
+                <p>Unlock skins, outfits, and emotes. Show off your style without affecting gameplay balance.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="features" id="download">
+        <h2>Download / Pre-Register</h2>
+        <p>Available soon on <strong>Android</strong> and <strong>iOS</strong>. Be the first to join the battle!</p>
+        <a href="#">Pre-register Now</a>
+    </section>
+
+    <section class="features" id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: info@battleguardians.com | Follow us on social media for updates!</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Battle Guardians. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
